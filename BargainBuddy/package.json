@@ -1,0 +1,7 @@
+{
+  "name": "bargainbuddy",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {"install:all":"npm --prefix web install && npm --prefix server install", "dev":"concurrently \"npm --prefix server run dev\" \"npm --prefix web run dev\"", "build":"npm --prefix web run build"},
+  "devDependencies": {"concurrently":"^9.1.2"}
+}
